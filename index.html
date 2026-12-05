@@ -141,8 +141,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 3rem;display:fl
 .hp-frame{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,rgba(var(--acc2-rgb),.22),transparent 70%),var(--bg2);border:2px solid rgba(var(--acc-rgb),.55);box-shadow:0 0 0 6px rgba(var(--acc-rgb),.06),0 0 60px rgba(var(--acc-rgb),.25),0 0 120px rgba(var(--acc2-rgb),.18);}
 .hp-frame img,.hp-frame .pt-ph,.hp-frame .pt-ph svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
 .hp-frame #photoImg{transform:scale(1.18);transform-origin:50% 36%;}
-.hp-ring{position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed rgba(var(--acc-rgb),.45);animation:spin 26s linear infinite;}
-.hp-ring::before{content:'';position:absolute;top:-5px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);}
+.hp-ring{position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(var(--acc-rgb),.25);}
+.hp-ring::before{display:none;content:'';position:absolute;top:-5px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);}
 .hero-photo .det{position:absolute;inset:16% 22% 28%;pointer-events:none;}
 .hero-photo .det-label{position:absolute;left:22%;top:calc(16% - 1.6rem);z-index:2;font-size:.62rem;color:var(--on-accent);background:var(--accent);padding:.1rem .45rem;border-radius:4px;white-space:nowrap;}
 .hero-photo figcaption{position:absolute;left:50%;bottom:-2.6rem;transform:translateX(-50%);white-space:nowrap;font-size:.66rem;color:var(--muted);}
@@ -579,7 +579,7 @@ footer a:hover{color:var(--accent);}
 
 <div class="spine" id="spine" aria-label="Sections">
   <div class="spine-fill" id="spineFill"></div>
-  <a href="#top" data-s="top"><span class="mono">input</span></a>
+  <a href="#top" data-s="top"><span class="mono">top</span></a>
   <a href="#about" data-s="about"><span class="mono">about</span></a>
   <a href="#projects" data-s="projects"><span class="mono">projects</span></a>
   <a href="#journey" data-s="journey"><span class="mono">journey</span></a>
@@ -617,8 +617,8 @@ footer a:hover{color:var(--accent);}
 <main>
 <!-- ABOUT -->
 <section id="about" class="reveal">
-  <div class="layer-tag mono">layer_01 · about</div>
-  <h2>Hello, <span class="glow">world.</span></h2>
+  <div class="layer-tag mono">01</div>
+  <h2>About me</h2>
   <p class="section-sub">A little about who I am and how I work.</p>
   <div class="about-grid">
     <div class="about-text">
@@ -648,8 +648,8 @@ footer a:hover{color:var(--accent);}
 
 <!-- PROJECTS -->
 <section id="projects" class="reveal">
-  <div class="layer-tag mono">layer_02 · projects</div>
-  <h2>Things I've <span class="glow">built.</span></h2>
+  <div class="layer-tag mono">02</div>
+  <h2>Projects</h2>
   <p class="section-sub">The projects I'm proudest of, built end to end.</p>
 
   <div class="sub-h mono">main projects</div>
@@ -663,17 +663,17 @@ footer a:hover{color:var(--accent);}
 
 <!-- JOURNEY -->
 <section id="journey" class="reveal">
-  <div class="layer-tag mono">layer_03 · journey</div>
-  <h2>My <span class="glow">journey.</span></h2>
-  <p class="section-sub">Education, training and volunteering: every epoch that shaped the model.</p>
+  <div class="layer-tag mono">03</div>
+  <h2>Journey</h2>
+  <p class="section-sub">Education, training and volunteering.</p>
   <div class="jr-jump" id="jrJump"></div>
   <div class="jr-groups" id="jrGroups"></div>
 </section>
 
 <!-- CERTIFICATIONS -->
 <section id="certifications" class="reveal">
-  <div class="layer-tag mono">layer_04 · certifications</div>
-  <h2>Saved <span class="glow">checkpoints.</span></h2>
+  <div class="layer-tag mono">04</div>
+  <h2>Certifications &amp; achievements</h2>
   <p class="section-sub">Certificates I've earned and hackathons I've taken on.</p>
   <div class="sub-h mono">hackathons &amp; achievements</div>
   <div class="wins" id="wins"></div>
@@ -693,14 +693,9 @@ footer a:hover{color:var(--accent);}
 
 <!-- SKILLS -->
 <section id="skills" class="reveal">
-  <div class="layer-tag mono">layer_05 · skills</div>
-  <h2>Trained <span class="glow">weights.</span></h2>
-  <p class="section-sub">What I work with, and how much training each skill has had so far.</p>
-  <div class="train-head mono" aria-hidden="true">
-    <span>epoch <b id="epoch">0</b>/50</span>
-    <span>loss <b id="loss">2.310</b></span>
-    <span>status <b id="trainStatus">waiting</b></span>
-  </div>
+  <div class="layer-tag mono">05</div>
+  <h2>Skills</h2>
+  <p class="section-sub">Languages, frameworks and tools I work with.</p>
   <div class="weights" id="weights"></div>
   <div class="sub-h mono">also in the toolbox</div>
   <div class="toolbox mono" id="toolbox"></div>
@@ -710,18 +705,18 @@ footer a:hover{color:var(--accent);}
 
 <!-- CONTACT -->
 <section id="contact" class="reveal">
-  <div class="layer-tag mono">layer_06 · output</div>
-  <h2>Let's build<br><span class="glow">something.</span></h2>
+  <div class="layer-tag mono">06</div>
+  <h2>Get in touch</h2>
   <div class="contact-grid">
     <div class="contact-left">
       <div class="avail mono"><i></i>open to internships &amp; collaborations</div>
-      <p class="lead">Have an opportunity, an idea or just want to say hi? Send a signal and I'll get back to you.</p>
+      <p class="lead">Have an opportunity, an idea or just want to say hi? Send me a message and I'll get back to you.</p>
       <div class="signal">
-        <div class="mc-bar mono"><i></i><i></i><i></i><span>transmit_signal.py</span></div>
+        <div class="mc-bar mono"><i></i><i></i><i></i><span>Send a message</span></div>
         <form id="signalForm">
-          <div><label for="fName" class="mono">your_name</label><input id="fName" name="name" autocomplete="name" placeholder="Jane Doe" required></div>
-          <div><label for="fMsg" class="mono">message</label><textarea id="fMsg" name="message" rows="4" placeholder="Hi Praneeth, …" required></textarea></div>
-          <button class="btn btn-primary" type="submit">Transmit signal ↯</button>
+          <div><label for="fName" class="mono">Name</label><input id="fName" name="name" autocomplete="name" placeholder="Jane Doe" required></div>
+          <div><label for="fMsg" class="mono">Message</label><textarea id="fMsg" name="message" rows="4" placeholder="Hi Praneeth, …" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send message</button>
         </form>
       </div>
     </div>
@@ -888,11 +883,11 @@ function build(){
   const pf = $('#hpFrame').getBoundingClientRect();
   const cx0 = pf.left - r.left + pf.width / 2, cy0 = pf.top - r.top + pf.height / 2, R = pf.width / 2;
   const small = W < 700, gap = small ? 13 : 15, targets = [];
-  const rings = small ? [R + 26, R + 44, R + 66, R + 94] : [R + 30, R + 52, R + 78, R + 110, R + 150];
+  const rings = small ? [R + 28, R + 58, R + 92] : [R + 32, R + 66, R + 104, R + 148];
   rings.forEach((rad, k) => {
-    const spacing = gap + k * 3, count = Math.round(2 * Math.PI * rad / spacing), off = Math.random() * 6.28;
+    const spacing = gap * 1.6 + k * 4, count = Math.round(2 * Math.PI * rad / spacing), off = Math.random() * 6.28;
     for (let i = 0; i < count; i++) {
-      if (k >= 2 && Math.random() < .18 + k * .08) continue; // outer rings thin out
+      if (k >= 1 && Math.random() < .2 + k * .1) continue; // outer rings thin out
       const a = off + i / count * 2 * Math.PI, rr = rad + (Math.random() - .5) * (4 + k * 3);
       targets.push({ x: cx0 + Math.cos(a) * rr, y: cy0 + Math.sin(a) * rr });
     }
@@ -909,7 +904,7 @@ function build(){
 
   // Connect each neuron to its nearest neighbours.
   edges = []; adj = parts.map(() => []);
-  const maxD = gap * 2.6, seen = new Set();
+  const maxD = gap * 3.6, seen = new Set();
   for (let i = 0; i < parts.length; i++) {
     const near = [];
     for (let j = 0; j < parts.length; j++) {
@@ -918,7 +913,7 @@ function build(){
       if (d < maxD * maxD) near.push([d, j]);
     }
     near.sort((a, b) => a[0] - b[0]);
-    for (const [, j] of near.slice(0, 3)) {
+    for (const [, j] of near.slice(0, 2)) {
       const k = i < j ? i + '_' + j : j + '_' + i;
       if (seen.has(k)) continue;
       seen.add(k);
@@ -926,8 +921,8 @@ function build(){
     }
   }
 
-  const n = W < 700 ? 22 : 48;
-  amb = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 }));
+  const n = W < 700 ? 12 : 24;
+  amb = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .12, vy: (Math.random() - .5) * .12 }));
   pulses = [];
 }
 
@@ -958,8 +953,8 @@ function step(now){
     p.vx += (tx - p.x) * .014; p.vy += (ty - p.y) * .014;
     const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
     if (d2 < 8100) {
-      const d = Math.sqrt(d2) || 1, f = (1 - d / 90) * 2.2;
-      p.vx += dx / d * f; p.vy += dy / d * f; p.glow = 1;
+      const d = Math.sqrt(d2) || 1, f = (1 - d / 90) * .8;
+      p.vx += dx / d * f; p.vy += dy / d * f;
     }
     p.vx *= .86; p.vy *= .86; p.x += p.vx; p.y += p.vy;
     p.glow *= .95;
@@ -970,10 +965,10 @@ function step(now){
     if (a.y < 0 || a.y > H) a.vy *= -1;
   }
   for (let i = rings.length - 1; i >= 0; i--) { rings[i].r += 7; if (rings[i].r > 320) rings.splice(i, 1); }
-  if (pulses.length < 28 && Math.random() < .35) spawnPulse();
+  if (pulses.length < 4 && Math.random() < .03) spawnPulse();
   for (let i = pulses.length - 1; i >= 0; i--) {
     const q = pulses[i];
-    q.t += .07;
+    q.t += .035;
     if (q.t >= 1) {
       parts[q.b].glow = Math.max(parts[q.b].glow, .8);
       q.life--;
@@ -993,8 +988,6 @@ function draw(){
       const d = Math.hypot(amb[i].x - amb[j].x, amb[i].y - amb[j].y);
       if (d < 150) { ctx.strokeStyle = `rgba(${C.net},${(1 - d / 150) * .14})`; ctx.beginPath(); ctx.moveTo(amb[i].x, amb[i].y); ctx.lineTo(amb[j].x, amb[j].y); ctx.stroke(); }
     }
-    const dm = Math.hypot(amb[i].x - mouse.x, amb[i].y - mouse.y);
-    if (dm < 200) { ctx.strokeStyle = `rgba(${C.acc},${(1 - dm / 200) * .45})`; ctx.beginPath(); ctx.moveTo(amb[i].x, amb[i].y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
   }
   ctx.fillStyle = `rgba(${C.net},.35)`;
   for (const a of amb) { ctx.beginPath(); ctx.arc(a.x, a.y, 1.6, 0, 6.29); ctx.fill(); }
@@ -1004,12 +997,12 @@ function draw(){
     ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 6.29); ctx.stroke();
   }
 
-  ctx.strokeStyle = `rgba(${C.net},.16)`; ctx.lineWidth = .7;
+  ctx.strokeStyle = `rgba(${C.net},.11)`; ctx.lineWidth = .7;
   ctx.beginPath();
   for (const [i, j] of edges) { ctx.moveTo(parts[i].x, parts[i].y); ctx.lineTo(parts[j].x, parts[j].y); }
   ctx.stroke();
 
-  ctx.fillStyle = `rgba(${C.net},.7)`;
+  ctx.fillStyle = `rgba(${C.net},.5)`;
   for (const p of parts) if (p.glow < .15) ctx.fillRect(p.x - .9, p.y - .9, 1.8, 1.8);
   for (const p of parts) {
     if (p.glow < .15) continue;
@@ -1022,7 +1015,7 @@ function draw(){
   for (const q of pulses) {
     const A = parts[q.a], B = parts[q.b]; if (!A || !B) continue;
     const x = A.x + (B.x - A.x) * q.t, y = A.y + (B.y - A.y) * q.t, col = C[q.c];
-    ctx.strokeStyle = `rgba(${col},.55)`; ctx.lineWidth = 1.2;
+    ctx.strokeStyle = `rgba(${col},.3)`; ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(x, y); ctx.stroke();
     ctx.fillStyle = `rgba(${col},.22)`; ctx.beginPath(); ctx.arc(x, y, 5, 0, 6.29); ctx.fill();
     ctx.fillStyle = `rgba(${col},1)`; ctx.beginPath(); ctx.arc(x, y, 1.8, 0, 6.29); ctx.fill();
@@ -1040,10 +1033,6 @@ const hero = $('.hero');
 hero.addEventListener('pointermove', e => {
   const r = cv.getBoundingClientRect();
   mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
-  if (Math.random() < .3 && parts.length) {
-    const [best, bd] = nearestNode(mouse.x, mouse.y, 3);
-    if (best >= 0 && bd < 3600 && pulses.length < 60) spawnPulse(best);
-  }
 });
 hero.addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
 
@@ -1629,7 +1618,7 @@ const wEl = $('#weights');
 SKILLS.forEach(s => {
   const r = document.createElement('div');
   r.className = 'w-row';
-  r.innerHTML = `<div class="w-name">${esc(s.name)}<span>${esc(s.note)}</span></div><div class="w-bar" role="meter" aria-label="${esc(s.name)}" aria-valuemin="0" aria-valuemax="1" aria-valuenow="${s.w}"><div class="w-fill"></div></div><div class="w-val mono">0.00</div>`;
+  r.innerHTML = `<div class="w-name">${esc(s.name)}<span>${esc(s.note)}</span></div><div class="w-bar" role="meter" aria-label="${esc(s.name)}" aria-valuemin="0" aria-valuemax="1" aria-valuenow="${s.w}"><div class="w-fill"></div></div><div class="w-val mono">0%</div>`;
   wEl.appendChild(r);
 });
 $('#toolbox').innerHTML = TOOLBOX.map(t => `<span>${esc(t)}</span>`).join('');
@@ -1637,22 +1626,18 @@ $('#softSkills').innerHTML = SOFT_SKILLS.map(t => `<span>${esc(t)}</span>`).join
 const fills = [...wEl.querySelectorAll('.w-fill')], vals = [...wEl.querySelectorAll('.w-val')];
 function setWeights(k){
   SKILLS.forEach((s, i) => {
-    const noise = (1 - k) * (Math.random() - .5) * .25;
-    const v = Math.max(0, Math.min(1, s.w * (1 - Math.exp(-4 * k)) / (1 - Math.exp(-4)) + noise));
+    const e = 1 - Math.pow(1 - k, 3), v = s.w * e;
     fills[i].style.width = (v * 100).toFixed(1) + '%';
-    vals[i].textContent = v.toFixed(2);
+    vals[i].textContent = Math.round(v * 100) + '%';
   });
-  $('#epoch').textContent = Math.round(k * 50);
-  $('#loss').textContent = (0.08 + 2.23 * Math.exp(-5 * k)).toFixed(3);
 }
 function train(){
-  if (reduceMotion) { setWeights(1); $('#trainStatus').textContent = 'converged ✓'; return; }
-  $('#trainStatus').textContent = 'training…';
-  const t0s = performance.now(), dur = 2200;
+  if (reduceMotion) { setWeights(1); return; }
+  const t0s = performance.now(), dur = 1200;
   (function tick(now){
     const k = Math.min(1, (now - t0s) / dur);
     setWeights(k);
-    if (k < 1) requestAnimationFrame(tick); else $('#trainStatus').textContent = 'converged ✓';
+    if (k < 1) requestAnimationFrame(tick);
   })(t0s);
 }
 const trainObs = new IntersectionObserver(([e]) => { if (e.isIntersecting) { train(); trainObs.disconnect(); } }, { threshold: .3 });
